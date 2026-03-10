@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>CarTube</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            padding: 15px 30px;
+            font-size: 22px;
+            font-weight: bold;
+            box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Grid */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            cursor: pointer;
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .card .info {
+            padding: 10px;
+        }
+
+        .card h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .card p {
+            margin: 5px 0 0;
+            color: gray;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>🚗 CarTube</header>
+
+<div class="container">
+    <div class="card">
+        <img src="https://source.unsplash.com/400x300/?bmw" alt="BMW">
+        <div class="info">
+            <h3>BMW M5</h3>
+            <p>Sport sedan</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://source.unsplash.com/400x300/?audi" alt="Audi">
+        <div class="info">
+            <h3>Audi RS7</h3>
+            <p>Luxury car</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://source.unsplash.com/400x300/?mercedes" alt="Mercedes">
+        <div class="info">
+            <h3>Mercedes AMG</h3>
+            <p>Premium class</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://source.unsplash.com/400x300/?lamborghini" alt="Lambo">
+        <div class="info">
+            <h3>Lamborghini</h3>
+            <p>Supercar</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://source.unsplash.com/400x300/?ferrari" alt="Ferrari">
+        <div class="info">
+            <h3>Ferrari</h3>
+            <p>Speed king</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
